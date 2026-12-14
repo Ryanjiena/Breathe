@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.12.180839",
+    "version": "2026.12.13.234032",
     "description": "yt-dlp (official) master builds",
     "homepage": "https://github.com/yt-dlp/yt-dlp-master-builds",
     "license": "Freeware",
@@ -11,16 +11,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.12.180839/yt-dlp.exe",
-            "hash": "sha512:d2b1e1b93c1d9b45e552665b4b6f81ee007f86af21601603d72ca180a69b65c23feb33e24d27cf7a16b9335e12fdc8b63edcb3175c9c43f77f6aa70c526eb7c0"
+            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.13.234032/yt-dlp.exe",
+            "hash": "sha512:dc343212e12d4637c5c5ee4a3018b821768f6c6752770a82c7faf6456cd8d3eb7aa2373aa173b4f81f322a2e8b47ff521cc15bdaba6969ca60288ef4b1a8e7e5"
         },
         "32bit": {
-            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.12.180839/yt-dlp_x86.exe#/yt-dlp.exe",
-            "hash": "sha512:72d67f898762dc35e131f85da4c00459a775ed64c4ddde796ec09c70195c21d620fbaa2090f4e8537d103179e077e0dba37768c939fa03c129b77de21d9a405a"
+            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.13.234032/yt-dlp_x86.exe#/yt-dlp.exe",
+            "hash": "sha512:121ac91c1801e726a07e400380a93a7368c87bd5956ee6598bbc9e7b84d819bdf688aadf9e04d7653cbdaca1c844ec17cee8d32cba7adbca1dc1f8ac31d120ee"
         },
         "arm64": {
-            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.12.180839/yt-dlp_arm64.exe#/yt-dlp.exe",
-            "hash": "sha512:23676118c93f6390e457800196cc424fb8bfb352a452b65a61b6c8cf79009d887c322038629a4454baf96e710fb81882efa98ff2aa9ab82832aa0b7e4e26aab8"
+            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.13.234032/yt-dlp_arm64.exe#/yt-dlp.exe",
+            "hash": "sha512:806632394bea526150d26a945e051fb29e9b2318acfde9efae7835af002591aea5c123199b19eb80a5617e67f28cd52ebcf8a0b7c16e110a86783603a9501268"
         }
     },
     "bin": "yt-dlp.exe",
