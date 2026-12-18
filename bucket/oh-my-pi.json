@@ -1,16 +1,16 @@
 {
-    "version": "19.7.1",
+    "version": "19.8.1",
     "description": "AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more (fork of pi).",
     "homepage": "https://omp.sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.7.1/omp-windows-x64.exe#/omp.exe",
-            "hash": "d5fa0192af0e870dd7b215c5615d02d6826c86224b2325c18f8e9b3dfd8e99f1"
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.1/omp-windows-x64.exe#/omp.exe",
+            "hash": "c32cff3ab19c1d6a8c7f2a82737922fed520359f6bbf3cb33dc0d31ecccf5e51"
         },
         "arm64": {
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.7.1/omp-windows-arm64.exe#/omp.exe",
-            "hash": "243a2290ee226ab1a6f59e262cd7dbb764b3bf0213fcea3e91c6ddf6894594a2"
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.1/omp-windows-arm64.exe#/omp.exe",
+            "hash": "b43b4a46b5fa888a4efe02f55e9a13efbbdcf8cd5f7f1ab873bdf63509b54ab9"
         }
     },
     "bin": "omp.exe",
