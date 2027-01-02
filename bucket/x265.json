@@ -1,26 +1,31 @@
 {
-    "version": "4.0+1-4ecee60-stable",
+    "version": "4.4+31-e56be9d",
     "description": "Encodes video or images into an H.265 / HEVC bitstream.",
     "homepage": "https://www.x265.org",
     "license": {
         "identifier": "GPL-2.0 or Commercial",
         "url": "https://www.x265.org/#licensing-faq"
     },
-    "url": "http://msystem.waw.pl/x265/x265-4.0+1-4ecee60-stable_vs2022-AVX2.7z",
-    "hash": "1bb9fc8e80c86344c8516efdd97c17b9f18fbae6cc0fe00deb372a6bbb291de1",
+    "url": "http://msystem.waw.pl/x265/x265-4.4+31-e56be9d_vs2026-PGO.7z",
+    "hash": "212c71e8f65d3db1b11ef9614cbbb11eb1ff66cd86bd2d6f59138fed05c3a1b6",
     "architecture": {
         "64bit": {
             "bin": [
                 "x265.exe",
-                "x265-8b.exe",
-                "x265-10b.exe",
-                "x265-12b.exe"
+                [
+                    "AVX2\\x265.exe",
+                    "x265-AVX2"
+                ],
+                [
+                    "non-PGO\\x265_32.exe",
+                    "x265-non-PGO"
+                ]
             ]
         },
         "32bit": {
             "bin": [
                 [
-                    "x265_32.exe",
+                    "non-PGO\\x265_32.exe",
                     "x265"
                 ]
             ]
@@ -28,9 +33,9 @@
     },
     "checkver": {
         "url": "http://msystem.waw.pl/x265/",
-        "regex": "x265-([^_]+)_vs2022-AVX2"
+        "regex": "x265-([^_]+)_(?<vs>vs\\d+)-PGO"
     },
     "autoupdate": {
-        "url": "http://msystem.waw.pl/x265/x265-$version_vs2022-AVX2.7z"
+        "url": "http://msystem.waw.pl/x265/x265-$version_$matchVs-PGO.7z"
     }
 }
